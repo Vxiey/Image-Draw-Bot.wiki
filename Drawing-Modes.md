@@ -1,28 +1,24 @@
-# Drawing Modes
+# Drawing modes and quality
 
-## Fast
+Start with the default or **Balanced / Auto**, then compare a fresh preview after changing one setting.
 
-Prioritizes completion speed. Good for timed drawing games.
+| Goal | Starting choice | Tradeoff |
+| --- | --- | --- |
+| First attempt | Balanced / Auto | General balance of time and recognizable detail |
+| Short drawing round | Extra Fast | Prioritizes shapes and speed; fine details may be omitted |
+| More small detail | Pixel Accurate | More planning work and mouse actions; allow extra time |
+| Clear simple contours | Quick Sketch | Emphasizes outlines rather than complete shading |
 
 ## Extra Fast
 
-Uses aggressive path planning plus outlines/fills where suitable. Best when the timer is very short.
-
-## Balanced / Normal
-
-Recommended for most drawings. Balances speed, detail and color accuracy.
+Uses connected paths and suitable outline/fill strategies to reduce drawing work. Fill is useful only with supported controls and suitably closed regions; unsafe or unsuitable fills fall back to strokes. It cannot guarantee a complex photo will finish within any chosen timer.
 
 ## Pixel Accurate
 
-Prioritizes source-image fidelity. It uses full-resolution planning, importance/detail maps and stronger protection for tiny features.
+Prioritizes coverage and detail. Actual results still depend on palette, brush width, planning resolution, target canvas and timing. It is not a guarantee of exact source-pixel reproduction in every drawing app.
 
-Pixel Accurate can create much more drawing work, so it is normally slower.
+## Drawing mode versus quality preset
 
-## Choosing a mode
+A quality preset changes the detail/speed balance. **Smart paths**, **Lines** and **Dots** describe how marks are delivered. Smart paths connects nearby pixels to reduce actions; dots can be much slower. Start with Smart paths unless the target needs another method.
 
-| Goal | Recommended mode |
-| --- | --- |
-| Very short game timer | Extra Fast |
-| Speed | Fast |
-| General use | Balanced |
-| Maximum detail | Pixel Accurate |
+[Preview](Preview) · [Settings and Tooltips](Settings-and-Tooltips) · [Performance and GPU](Performance-and-GPU)

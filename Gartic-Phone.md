@@ -1,28 +1,18 @@
-# Gartic Phone Setup
+# Gartic Phone setup
 
-Draw Studio supports a dedicated Gartic Phone workflow.
+The supported workflow requires Google Chrome with **Artist Tools for Gartic Phone** installed and enabled, and the Gartic Phone profile selected in Image Draw Bot.
 
-## Required
+[Artist Tools on the Chrome Web Store](https://chromewebstore.google.com/detail/artist-tools-for-gartic-p/jimdddbdlngpncjdbfggmjieegcnjcbd)
 
-- Google Chrome
-- Gartic Phone open in Chrome
-- **Artist Tools for Gartic Phone** installed and enabled
-- Gartic Phone profile selected in Draw Studio
+1. Enable the extension and reload Gartic Phone.
+2. Open a drawable canvas and keep browser zoom/layout stable.
+3. Choose the **Gartic Phone** profile.
+4. For a manual first attempt, turn **Browser One-Click Mode off** and leave Drop-In Start unarmed before importing an image.
+5. Run **Auto setup browser** or **One-click Setup + Verify**. Check canvas, palette and brush controls; calibrate manually if requested.
+6. Build a preview, choose a time budget with room before the round ends, then **Unlock full drawing → Start drawing**.
 
-Install Artist Tools from the Chrome Web Store:
+Extra Fast may help short rounds but sacrifices some detail. Keep the round timer visible if using timer detection. If detection is uncertain, use a manual time budget.
 
-https://chromewebstore.google.com/detail/artist-tools-for-gartic-p/jimdddbdlngpncjdbfggmjieegcnjcbd
+Automatic one-click/drop modes can start after image import when enabled; learn the manual path first. Use automation only in sessions where it is permitted and other participants know what is being used.
 
-## Setup order
-
-1. Install and enable Artist Tools.
-2. Reload Gartic Phone.
-3. Open a drawing canvas.
-4. Select the Gartic Phone profile in Draw Studio.
-5. Run calibration/preflight if requested.
-6. Select the exact canvas area.
-7. Use Fast or Extra Fast for short timers.
-
-## If drawing is offset
-
-Recheck browser zoom, window size and canvas selection. Recalibrate if the browser layout changed.
+[Preview](Preview) · [Drawing modes](Drawing-Modes) · [Troubleshooting](Troubleshooting)

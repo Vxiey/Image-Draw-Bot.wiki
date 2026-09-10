@@ -1,6 +1,6 @@
 # Color Engine
 
-Draw Studio maps source-image colors to colors the selected target can actually draw.
+Image Draw Bot maps source-image colors to colors the selected target can actually draw.
 
 The color system includes:
 

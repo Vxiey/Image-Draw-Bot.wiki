@@ -1,16 +1,19 @@
-# Microsoft Paint Setup
+# Microsoft Paint setup
 
-Microsoft Paint is the recommended target for learning Draw Studio.
+## Automatic workflow
 
-## First setup
+Open one Paint window with a blank, fully visible canvas. Select **Microsoft Paint**, load an image and press **Prepare Paint & draw**. The app prepares the canvas, Pencil size, palette and RGB controls before drawing. Tests and previews are optional.
 
-1. Open Paint with a blank image.
-2. Choose the brush/tool you want to use.
-3. Select the Microsoft Paint profile in Draw Studio.
-4. Load your source image.
-5. Run Paint color/tool calibration when needed.
-6. Select only the Paint image canvas.
-7. Run mouse and small-drawing tests.
-8. Check Fast Dry Run and preview.
+Keep Paint and Image Draw Bot at the same Windows privilege level, normally without administrator rights. Preparation can stop when multiple Paint windows, covered controls or ambiguous fields make detection unreliable.
 
-Keep Paint and Draw Studio at the same Windows privilege level. Normally, run both without administrator rights.
+## Custom color palette for picture
+
+With an image loaded, this action analyzes important colors, prepares Edit colors R/G/B controls when needed and enters image-specific custom colors. It operates Paint controls: leave the mouse alone. RGB calibration is saved separately from canvas detection. Preloading colors does not guarantee every later mark is correct; runtime checks still apply.
+
+## When setup fails
+
+Read the status message. Make the full blank canvas and toolbar visible, close extra Paint windows and check the selected profile. Changes to zoom, scaling and tool layout can require recalibration. Manual calibration is available, but the automatic Start path still requires successful fresh preparation.
+
+Automatic accessible-control matching covers Swedish and English names in supported modern Paint layouts. Other versions or layouts may need manual setup. Passing automated tests does not guarantee compatibility with every Paint installation.
+
+[Detailed automatic preparation and validation scope](https://github.com/Vxiey/Image-Draw-Bot/blob/main/docs/PAINT-AUTOMATIC-PREPARATION.md) · [Troubleshooting](Troubleshooting)

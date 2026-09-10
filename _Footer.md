@@ -1,1 +1,1 @@
-**Draw Studio** · Windows auto-draw for Gartic Phone, Skribbl.io and Microsoft Paint · [Main repository](https://github.com/Vxiey/Draw-Studio)
+**Image Draw Bot** · [Home](Home) · [Get started](Getting-Started) · [Downloads](Installation) · [Repository](https://github.com/Vxiey/Image-Draw-Bot)

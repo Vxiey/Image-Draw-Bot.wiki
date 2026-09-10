@@ -1,41 +1,24 @@
 # Installation
 
-## Source ZIP requirements
+Requires Windows 10/11, 64-bit. Packaged downloads include Python. A GPU is optional.
 
-- Windows 10 or Windows 11, 64-bit
-- Python 3.10 or newer
-- Internet access during the first dependency installation
-- The entire ZIP extracted to a normal writable folder
+## Windows installer — recommended
 
-Do **not** run Draw Studio directly from inside the ZIP archive.
+1. Download [Image Draw Bot v1.0.144-rc4 Setup](https://github.com/Vxiey/Image-Draw-Bot/releases/download/v1.0.144-rc4/ImageDrawBot-1.0.144-rc4-Windows-x64-Setup.exe).
+2. Close any running Image Draw Bot instance and run Setup.
+3. Open **Image Draw Bot** from the Start menu.
+4. Open **Get started** in the header, then follow [First Use](First-Use).
 
-## Starting the source build
+## Portable ZIP
 
-Run:
+Download the [Windows ZIP](https://github.com/Vxiey/Image-Draw-Bot/releases/download/v1.0.144-rc4/ImageDrawBot-1.0.144-rc4-Windows-x64.zip), extract the entire archive, and run **ImageDrawBot/ImageDrawBot.exe**. Keep the supporting files, including `_internal`, together. Do not run inside the ZIP or move only the executable.
 
-```bat
-Start.bat
-```
+## Source checkout
 
-On first launch, Draw Studio creates a private `.venv`, installs the required Python packages and checks optional GPU acceleration.
+Source runs require 64-bit Python 3.10+ and internet for dependency installation. Follow the [source instructions](https://github.com/Vxiey/Image-Draw-Bot#run-from-source). Source code archives are different from the packaged Windows ZIP.
 
-Main dependencies include:
+## Verification and publisher
 
-- Python
-- NumPy
-- Pillow
-- CustomTkinter / Tkinter
-- keyboard
-- tkinterdnd2
-- requests
-- qrcode
+[SHA-256 checksums](https://github.com/Vxiey/Image-Draw-Bot/releases/download/v1.0.144-rc4/ImageDrawBot-1.0.144-rc4-SHA256.txt) verify downloaded file integrity. Published packages are unsigned: Windows may show an unknown-publisher warning or block execution. Checksums are not publisher signatures.
 
-## Packaged EXE
-
-A packaged `DrawStudio.exe` does not require a separate Python installation.
-
-## Gartic Phone extra requirement
-
-Gartic Phone requires **Google Chrome** and **Artist Tools for Gartic Phone**:
-
-https://chromewebstore.google.com/detail/artist-tools-for-gartic-p/jimdddbdlngpncjdbfggmjieegcnjcbd
+[Updates](Updates) · [Troubleshooting](Troubleshooting)

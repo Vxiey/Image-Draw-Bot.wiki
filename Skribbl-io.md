@@ -1,14 +1,12 @@
-# Skribbl.io Setup
+# Skribbl.io setup
 
-## Basic setup
+1. Open a drawable canvas and select the matching Skribbl.io profile.
+2. Keep browser size and zoom stable.
+3. For a manual first attempt, turn **Browser One-Click Mode off** and leave drop-start modes unarmed before loading an image.
+4. Run **Auto setup browser** or **One-click Setup + Verify** where available. Verify the palette and select only the drawable canvas if manual selection is needed.
+5. Build a fresh preview. Choose a time budget that leaves room before the round ends.
+6. Follow the setup messages, then **Unlock full drawing → Start drawing**.
 
-1. Open Skribbl.io in your browser.
-2. Keep the browser window at a stable size and zoom level.
-3. Select the Skribbl profile in Draw Studio.
-4. Load the source image.
-5. Select the drawing canvas only.
-6. Run preflight and preview before starting.
+If the palette or layout changes, verify calibration again. **Esc** stops immediately. Use automation only in sessions where it is permitted.
 
-Short game timers usually work best with **Fast** or **Extra Fast** modes.
-
-If the palette or browser layout changes, verify calibration again.
+[First Use](First-Use) · [Drawing Modes](Drawing-Modes)

@@ -1,29 +1,25 @@
-# First Use
+# Your first drawing
 
-## 1. Open your drawing target
+Use a simple image with clear outlines and a few flat colors. Keep default quality and hardware settings initially.
 
-Open Microsoft Paint, Gartic Phone, Skribbl.io or another supported target.
+## Microsoft Paint
 
-## 2. Select the correct profile
+1. Open one Paint window with an empty canvas fully visible.
+2. Choose **Microsoft Paint** in Image Draw Bot, then **Select image**.
+3. Open **Get started** if you want explanations. Build preview or run a small test if useful; these are optional in the Paint workflow.
+4. Press **Prepare Paint & draw** when ready. This prepares Paint and starts drawing; it is not a setup-only button.
+5. Leave the mouse alone. **Esc** stops; **F6** pauses/resumes.
 
-Profiles keep their own calibration and settings. Do not calibrate one target while another profile is selected.
+If preparation reports a problem, read the status and correct it before retrying. See [Paint setup](Microsoft-Paint).
 
-## 3. Load an image
+## Browser games
 
-Use the image selector, drag-and-drop or paste when supported.
+1. Open a drawable canvas and choose the matching profile.
+2. For a manual first attempt, turn **Browser One-Click Mode off** and leave drop-start modes unarmed before adding the image. Enabled automatic modes can start drawing after import.
+3. Select a local image and run **One-click Setup + Verify** or **Auto setup browser** where supported.
+4. Confirm the canvas excludes browser controls. Check a fresh preview.
+5. Use **Unlock full drawing → Start drawing**, following any remaining setup message and the countdown.
 
-## 4. Calibrate
+For Gartic Phone, first follow its [Chrome/Artist Tools setup](Gartic-Phone). [Skribbl.io setup](Skribbl-io) has its own profile.
 
-Follow the in-app calibration guide for colors and tools.
-
-## 5. Select the drawing area
-
-Select **only the canvas**. Do not include buttons, toolbars, menus or browser UI.
-
-## 6. Verify safety
-
-Run the mouse test, small drawing test, Safety Preflight and Fast Dry Run.
-
-## 7. Choose a render mode
-
-Start with **Balanced** or **Fast**. Use Pixel Accurate only when detail is more important than speed.
+Keep **Auto clear target canvas** off unless you want existing artwork erased. A **Small test** also draws on the real canvas.
